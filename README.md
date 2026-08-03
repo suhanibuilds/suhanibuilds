@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Suhani 👋
 
-<!--
-**suhanibuilds/suhanibuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Web Developer passionate about building modern, responsive web applications using React, Next.js, Node.js, Express.js, and MongoDB.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into real products, building clean user experiences, and continuously improving my development skills through real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,tailwind,bootstrap,git,github,vercel,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🌍 Growth with Emma
+Business coach portfolio platform built with Next.js.
+
+🔗 Live Demo: [click here/](https://growth-with-emma.vercel.app/)
+
+---
+
+### 🏡 WanderWells
+A full-stack Airbnb-inspired booking platform with authentication, reviews, categories, and Razorpay integration.
+
+🔗 GitHub: [Github_repo](https://github.com/Suhanii-13/WanderWells).
+
+---
+
+### 💼 M.S. Info Care
+Corporate website built using Next.js and deployed on Vercel.
+
+🔗 Live Demo: [Click here](https://msinfocare.vercel.app/)
+
+---
+
+## 🛠 Currently Working On
+
+- Improving my full-stack development skills
+- Building modern web applications
+- Learning scalable application architecture
+- Exploring new technologies
+
+---
+
+## 📫 Connect
+
+📧 Email:suhanishaikh.me@gmail.com
+
+Thanks for visiting! 😊
