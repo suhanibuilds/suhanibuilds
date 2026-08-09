@@ -23,10 +23,10 @@ Business coach portfolio platform built with Next.js.
 
 ---
 
-### 🏡 WanderWells
-A full-stack Airbnb-inspired booking platform with authentication, reviews, categories, and Razorpay integration.
+### 🏡 nestly
+Nestly — full-stack property rental platform with booking, simulated payments, and real-time-style notifications, built with Next.js and MongoDB.
 
-🔗 GitHub: [Github_repo](https://github.com/Suhanii-13/WanderWells).
+🔗 GitHub: [live link](https://nestly-lovat.vercel.app/).
 
 ---
 
